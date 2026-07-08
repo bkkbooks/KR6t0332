@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6t0332/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0332/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0332_001-T.yaml, hash: 'sha256:727bb296a7a29fcc890b4afd8dc511300800b83fae87301f4a77a6a89308d9f6'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0332_001-T.markers.yaml, hash: 'sha256:6b291d26815c1849deb7d830026b45e6b59927b9d899d47dff3617efede66828'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 5944
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0332_T_001-0405c14.h.1
+    span:
+    - body
+    - 0
+    - 5944
+  label: 流祖上人箇條名目
+  type: section
+  level: 2
+metadata:
+  title: 流祖上人箇條名目
+  identifiers:
+    krp: KR6t0332
+    canon: T
+    vol: '83'
+    'no': '2626'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0332.xml
+  edition:
+    short: T
+hash: sha256:aae3d4752b5082c72242d0664fe8ea8d07ccba6bff605d4a3a702e0a7f2fc7f7

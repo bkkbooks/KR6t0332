@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR6t0332/v1
+canonical_location: https://kanripo.org/bkk/KR6t0332/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0332_001.yaml, hash: 'sha256:d921b1d771aa5e9517ef4554474b220be71f762f9b805e691d61b1fd3b68acaf'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0332_001.markers.yaml, hash: 'sha256:da036495633bff225cdb19b534ba2a4fb30ee473a253da8471c090626a7e51f5'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 5944
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0332_T_001-0405c14.h.1
+    span:
+    - body
+    - 0
+    - 5944
+  label: 流祖上人箇條名目
+  type: section
+  level: 2
+metadata:
+  title: 流祖上人箇條名目
+  identifiers:
+    krp: KR6t0332
+    canon: T
+    vol: '83'
+    'no': '2626'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0332.xml
+  edition:
+    short: bkk
+hash: sha256:b3369f6bb98bfe8e74f702fad0528c60453ec864d2b0696a3592e0bbd099208e
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
